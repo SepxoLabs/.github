@@ -44,3 +44,13 @@ Repositories under this organization are product showcases and shared tools. Pro
 ## License
 
 Showcase content in this organization is © Sepxo Labs unless a repository states otherwise. See each repository for its license terms.
+
+## Connect
+
+- Website: https://sepxolabs.com
+- Email: hello@sepxolabs.com
+- Facebook: https://www.facebook.com/profile.php?id=61597087736725
+- Threads: https://www.threads.com/@sepxolabs
+- X (Wall Street Radar): https://x.com/WSRadarHQ
+- X (Earth Radar): https://x.com/EarthRadarLive
+- Location: Lam Dong, Vietnam
